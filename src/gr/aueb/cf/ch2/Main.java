@@ -7,6 +7,8 @@ public class Main {
         int a = 5;
         int b = 10;
         int sum = 0;
+
+        System.out.println("Hello There World");
     }
     public static int add(int a, int b){
         return a + b;
